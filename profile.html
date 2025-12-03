@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="top-header">
+        <div class="profile-title">Profile</div>
+        <div class="coin-balance">
+            <i class="fas fa-coins"></i> 700
+        </div>
+    </div>
+
+    <div class="profile-section">
+        <div class="profile-avatar">M</div>
+        <div class="profile-name">User Name</div>
+        <div class="profile-email">user.email@example.com</div>
+    </div>
+
+    <div class="profile-actions-grid">
+        <div class="action-button">
+            <i class="fas fa-history"></i>
+            <span>Account History</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-trophy"></i>
+            <span>My Rewards</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-question-circle"></i>
+            <span>Help & Faqs</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-star"></i>
+            <span>Rate Us</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-shield-alt"></i>
+            <span>Privacy Policy</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-file-alt"></i>
+            <span>Term & Condition</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-globe"></i>
+            <span>English</span>
+        </div>
+        <div class="action-button">
+            <i class="fas fa-gift"></i>
+            <span>Gift Voucher</span>
+        </div>
+        <div class="action-button">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+        </div>
+
+        <div id="auth-buttons-container">
+            <div id="loginButton" class="action-button" style="display: none;">
+                <a href="signin.html"></a>
+                <i class="fas fa-sign-in-alt"></i>
+                <span>Login</span>
+            </div>
+            <div id="logoutButton" class="action-button" style="display: none;">
+                <a href="welcome.html"></a>
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Logout</span>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bottom-nav">
+        <div class="nav-item">
+            <a href="index.html">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+        </div>
+
+        <div class="nav-item" id="wallet-nav">
+            <a href="#">
+                <i class="fas fa-wallet"></i>
+                <span>Wallet</span>
+            </a>
+        </div>
+        <div class="nav-item active">
+            <a href="rewards.html">
+                <i class="fas fa-gift"></i>
+                <span>Rewards</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </div>
+    </footer>
+
+
+<!-- near the end, before </body> -->
+<script src="script.js"></script>
+<script src="profileAuth.js"></script>
+<!-- Coin HUD for cross-page coin updates -->
+<script src="coinHUD.js"></script>
+</body>
+</html>

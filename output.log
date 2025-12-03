@@ -1,0 +1,33 @@
+MongoDB Connected: ac-yfa3tr0-shard-00-00.cstgxxk.mongodb.net
+Indexes created successfully
+MongoDB connection successful
+Server running on port 5000
+API available at http://localhost:5000
+Signup attempt received: { name: 'efs', email: 'sdfs@gamil.com', password: 'efs@123' }
+User created: {
+  name: 'efs',
+  email: 'sdfs@gamil.com',
+  password: '$2a$10$5/I/ka/RvFcrR4MfQriuQuBdJzeXNyitvTNPKPk121neglZEyo.0.',
+  activeSession: false,
+  lastLoginAt: null,
+  lastLoginIP: null,
+  balance: 0,
+  _id: new ObjectId("68637e5198b3562229e722d5"),
+  createdAt: 2025-07-01T06:21:05.298Z,
+  updatedAt: 2025-07-01T06:21:05.298Z,
+  __v: 0
+}
+Signup attempt received: { name: 'xfbc', email: 'xcfb@gmail.com', password: 'xfbc@123' }
+User created: {
+  name: 'xfbc',
+  email: 'xcfb@gmail.com',
+  password: '$2a$10$/j.KqU3xn.ySgf3aZb6uH.aBVeDQH1cf5EjuN.6plckFJi0IvzWGy',
+  activeSession: false,
+  lastLoginAt: null,
+  lastLoginIP: null,
+  balance: 0,
+  _id: new ObjectId("6863c8e798b3562229e722d7"),
+  createdAt: 2025-07-01T11:39:19.558Z,
+  updatedAt: 2025-07-01T11:39:19.558Z,
+  __v: 0
+}

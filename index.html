@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timepass Money</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="hero-section">
+        <div class="header-content">
+            <h1 class="hero-title">TimePass Money</h1>
+            <p class="hero-subtitle">Your ultimate solution for seamless transactions.</p>
+            <!-- Right-corner header status -->
+            <div class="header-right">
+                <span id="headerUser" class="header-user"></span>
+                <button id="startGameBtn" class="action-btn" style="display:none;">Play</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <!-- Fun Items Section -->
+        <section class="section-cards">
+            <h2>Fun Items</h2>
+            <div class="cards-grid">
+                <div class="card fun-card">
+                    <div class="card-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Play Games</h3>
+                        <p>Win coins while having fun</p>
+                        <button class="action-btn">Play Now</button>
+                    </div>
+                </div>
+                <div class="card fun-card">
+                    <div class="card-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Play Quiz</h3>
+                        <p>Test your knowledge</p>
+                        <button class="action-btn">Start Quiz</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Game Section -->
+        <section class="section-cards">
+            <h2>Featured Games</h2>
+            <div class="cards-grid">
+                <a href="https://play.famobi.com/truck-trials" target="_blank" rel="noopener noreferrer" class="game-link">
+                    <img src="game/TruckTrialsTeaser.jpg" alt="Truck Trials" class="game-icon">
+                    <span>Truck Trials</span>
+                </a>
+                <a href="https://play.famobi.com/endless-truck" target="_blank" class="game-link">
+                    <img src="game/EndlessTruckTeaser.jpg" alt="Endless Truck" class="game-icon">
+                    <span>Endless Truck</span>
+                </a>
+                <a href="https://play.famobi.com/gold-mine" target="_blank" class="game-link">
+                    <img src="game/GoldMineTeaser.jpg" alt="Gold Mine" class="game-icon">
+                    <span>Gold Mine</span>
+                </a>
+                <a href="https://play.famobi.com/diamond-rush" target="_blank" class="game-link">
+                    <img src="game/DiamondRushTeaser.jpg" alt="Diamond Rush" class="game-icon">
+                    <span>Diamond Rush</span>
+                </a>         
+                <a href="https://play.famobi.com/cannon-balls-3d" target="_blank" class="game-link">
+                    <img src="game/CannonBalls3dTeaser.jpg" alt="Cannon Balls 3D" class="game-icon">
+                    <span>Cannon Balls 3D</span>
+                </a>
+                <a href="https://play.famobi.com/element-blocks" target="_blank" class="game-link">
+                    <img src="game/ElementBlocksTeaser.jpg" alt="Element Blocks" class="game-icon">
+                    <span>Element Blocks</span>
+                </a>
+                <a href="https://play.famobi.com/bubble-tower-3d" target="_blank" class="game-link">
+                    <img src="game/BubbleTower3dTeaser.jpg" alt="Bubble Tower 3D" class="game-icon">
+                    <span>Bubble Tower 3D</span>
+                </a>
+                <a href="https://play.famobi.com/8-ball-billiards-classic" target="_blank" class="game-link">
+                    <img src="game/8BallBilliardsClassicTeaser.jpg" alt="8 Ball Billiards Classic" class="game-icon">
+                    <span>8 Ball Billiards</span>
+                </a>
+                <a href="https://play.famobi.com/solitaire-klondike" target="_blank" class="game-link">
+                    <img src="game/SolitaireKlondikeTeaser.jpg" alt="Solitaire Klondike" class="game-icon">
+                    <span>Solitaire</span>
+                </a>
+                <a href="https://play.famobi.com/totemia-cursed-marbles" target="_blank" class="game-link">
+                    <img src="game/TotemiaCursedMarblesTeaser.jpg" alt="Totemia Cursed Marbles" class="game-icon">
+                    <span>Totemia</span>
+                </a>
+                <a href="https://play.famobi.com/moto-x3m-pool-party" target="_blank" class="game-link">
+                    <img src="game/MotoX3mPoolPartyTeaser.jpg" alt="Moto X3M Pool Party" class="game-icon">
+                    <span>Moto X3M</span>
+                </a>
+                <a href="https://play.famobi.com/tower-crash-3d" target="_blank" class="game-link">
+                    <img src="game/TowerCrash3dTeaser.jpg" alt="Tower Crash 3D" class="game-icon">
+                    <span>Tower Crash 3D</span>
+                </a>
+                <a href="https://play.famobi.com/archery-world-tour" target="_blank" class="game-link">
+                    <img src="game/ArcheryWorldTourTeaser.jpg" alt="Archery World Tour" class="game-icon">
+                    <span>Archery World</span>
+                </a>
+                <a href="https://play.famobi.com/onet-connect-classic" target="_blank" class="game-link">
+                    <img src="game/OnetConnectClassicTeaser.jpg" alt="Onet Connect Classic" class="game-icon">
+                    <span>Onet Connect</span>
+                </a>
+                <a href="https://play.famobi.com/table-tennis-world-tour" target="_blank" class="game-link">
+                    <img src="game/TableTennis_WorldTour_Teaser.jpg" alt="Table Tennis World Tour" class="game-icon">
+                    <span>Table Tennis</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bottom-nav">
+        <div class="nav-item">
+            <a href="index.html">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+        </div>
+        <div class="nav-item" id="wallet-nav">
+            <a href="#">
+                <i class="fas fa-wallet"></i>
+                <span>Wallet</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="rewards.html">
+                <i class="fas fa-gift"></i>
+                <span>Rewards</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="profile.html" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Inline script to launch games via backend and open in same tab -->
+    <script>
+      (function() {
+        const API_BASE = 'http://127.0.0.1:5001';
+        function getUser() {
+          try {
+            const raw = localStorage.getItem('user');
+            return raw ? JSON.parse(raw) : null;
+          } catch { return null; }
+        }
+        async function startGame(linkEl) {
+          const user = getUser();
+          if (!user || !user.token) {
+            window.location.href = 'signin.html';
+            return;
+          }
+          const redirectUrl = linkEl.href;
+          try {
+            const resp = await fetch(`${API_BASE}/api/games/click`, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                Authorization: `Bearer ${user.token}`
+              },
+              body: JSON.stringify({
+                gameId: linkEl.textContent.trim(),
+                redirectUrl
+              })
+            });
+            const data = await resp.json();
+            if (resp.ok && data.redirectUrl) {
+              window.location.href = data.redirectUrl;
+            } else {
+              window.location.href = redirectUrl; // fallback
+            }
+          } catch {
+            window.location.href = redirectUrl; // fallback
+          }
+        }
+        document.querySelectorAll('.game-link').forEach(a => {
+          a.addEventListener('click', (ev) => {
+            ev.preventDefault(); // stop _blank behavior
+            startGame(a);
+          });
+        });
+      })();
+    </script>
+
+    <!-- Coin HUD for cross-page coin updates -->
+    <script src="coinHUD.js"></script>
+</body>
+</html>

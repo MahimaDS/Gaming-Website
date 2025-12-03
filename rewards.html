@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-header"></div>
+    <main>
+        <section class="section-cards">
+
+            <!-- Social Section -->
+            <div class="section-card">
+                <h2>Connect & Earn</h2>
+                <div class="card invite-card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Invite Friends</h3>
+                        <p>Earn ₹50 per referral</p>
+                        <button class="action-btn">Invite Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Survey Tasks Sub-section -->
+            <section class="section-cards">
+                <h3>Survey Tasks</h3>
+                <div class="cards-grid">
+                    <!-- Placeholder for survey providers like Bitlabs, CPX Research -->
+                    <div class="card earn-card">
+                        <div class="card-icon">
+                            <i class="fas fa-poll"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Bitlabs</h3>
+                            <p>Complete surveys</p>
+                            <button class="action-btn">Start</button>
+                        </div>
+                    </div>
+                    <div class="card earn-card">
+                        <div class="card-icon">
+                            <i class="fas fa-poll"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>CPX Research</h3>
+                            <p>Share your opinion</p>
+                            <button class="action-btn">Start</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- In-App Task Sub-section (formerly "Earn More Coins") -->
+            <section class="section-cards">
+                <h3>In-App Task</h3>
+                <div class="rewards-list">
+                    <div class="reward-item">
+                        <div class="reward-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h3>Task Offers</h3>
+                            <p>Complete simple tasks</p>
+                        </div>
+                        <button class="action-btn">View Tasks</button>
+                    </div>
+                    <div class="reward-item">
+                        <div class="reward-icon">
+                            <i class="fas fa-poll"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h3>Survey Offers</h3>
+                            <p>Share your opinion</p>
+                        </div>
+                        <button class="action-btn">Take Survey</button>
+                    </div>
+                    <div class="reward-item">
+                        <div class="reward-icon">
+                            <i class="fas fa-dice"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h3>Lucky Number</h3>
+                            <p>Daily number rewards</p>
+                        </div>
+                        <button class="action-btn">Try Luck</button>
+                    </div>
+                    <div class="reward-item">
+                        <div class="reward-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h3>Jackpot</h3>
+                            <p>Win big prizes!</p>
+                        </div>
+                        <button class="action-btn">Play Jackpot</button>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="bottom-nav">
+        <div class="nav-item">
+            <a href="index.html">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+        </div>
+
+        <div class="nav-item" id="wallet-nav">
+            <a href="#">
+                <i class="fas fa-wallet"></i>
+                <span>Wallet</span>
+            </a>
+        </div>
+        <div class="nav-item active">
+            <a href="rewards.html">
+                <i class="fas fa-gift"></i>
+                <span>Rewards</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </div>
+    </footer>
+
+
+
+    <!-- near the end, before </body> -->
+    <script src="script.js"></script>
+    <!-- Coin HUD for cross-page coin updates -->
+    <script src="coinHUD.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Timepass Money</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="form-box">
+            <div class="app-title">Timepass Money</div>
+            <h2 class="form-title">Create Account</h2>
+            <form id="signup-form" class="auth-form">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" name="username" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-group password-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                    <span class="password-toggle">
+                        <i class="fas fa-eye toggle-password" data-target="password"></i>
+                    </span>
+                </div>
+                <div class="form-group password-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="confirm-password" name="confirmPassword" placeholder="Confirm Password" required>
+                    <span class="password-toggle">
+                        <i class="fas fa-eye toggle-password" data-target="confirm-password"></i>
+                    </span>
+                </div>
+                <button type="submit" class="auth-btn">Sign Up</button>
+            </form>
+            <div class="form-footer">
+                <p>Already have an account? <a href="signin.html">Sign In</a></p>
+                <div class="nav-links">
+                    <a href="welcome.html" class="back-link"><i class="fas fa-arrow-left"></i> Back</a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Remove the auth.js script if it exists -->
+    <script type="module" src="./authService.js"></script>
+    <script src="./password-toggle.js"></script>
+    <script type="module">
+        import { signup } from './authService.js';
+    
+        document.addEventListener('DOMContentLoaded', () => {
+            const signupForm = document.getElementById('signup-form');
+            const errorMessage = document.createElement('div');
+            errorMessage.className = 'error-message';
+            errorMessage.style.color = 'red';
+            errorMessage.style.marginBottom = '15px';
+            errorMessage.style.display = 'none';
+            signupForm.insertBefore(errorMessage, signupForm.querySelector('button[type="submit"]'));
+    
+            if (signupForm) {
+                signupForm.addEventListener('submit', async (event) => {
+                    event.preventDefault();
+                    errorMessage.style.display = 'none';
+    
+                    const name = signupForm.querySelector('input[name="username"]').value.trim();
+                    const email = signupForm.querySelector('input[name="email"]').value.trim();
+                    const password = signupForm.querySelector('input[name="password"]').value;
+                    const confirmPassword = signupForm.querySelector('input[name="confirmPassword"]').value;
+    
+                    if (!name || !email || !password || !confirmPassword) {
+                        errorMessage.textContent = 'Please fill in all fields';
+                        errorMessage.style.display = 'block';
+                        return;
+                    }
+    
+                    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                        errorMessage.textContent = 'Please enter a valid email address';
+                        errorMessage.style.display = 'block';
+                        return;
+                    }
+    
+                    if (password.length < 6) {
+                        errorMessage.textContent = 'Password must be at least 6 characters long';
+                        errorMessage.style.display = 'block';
+                        return;
+                    }
+    
+                    if (password !== confirmPassword) {
+                        errorMessage.textContent = 'Passwords do not match';
+                        errorMessage.style.display = 'block';
+                        return;
+                    }
+    
+                    try {
+                        const result = await signup(name, email, password);
+                        if (result.success) {
+                            // Successful signup → go to index
+                            window.location.replace('index.html');
+                        } else {
+                            errorMessage.textContent = result.message || 'Signup failed. Please try again.';
+                            errorMessage.style.display = 'block';
+                        }
+                    } catch (e) {
+                        errorMessage.textContent = 'Network error. Please check if the server is running.';
+                        errorMessage.style.display = 'block';
+                    }
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
